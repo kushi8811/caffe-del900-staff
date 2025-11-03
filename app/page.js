@@ -61,13 +61,15 @@ const BookingsPage = () => {
 
       {/* Login Form */}
       {loggedIn === false && (
-        <div className="w-full max-w-md bg-white rounded-md shadow-lg p-6">
-          <h2 className="text-2xl font-bold mb-4 text-center">Staff Login</h2>
+        <div className="w-full max-w-md bg-white rounded-md shadow-lg p-6 border-2 border-black">
+          <h2 className="text-2xl font-bold mb-4 text-center text-black">
+            Staff Login
+          </h2>
           <form onSubmit={handleLogin} className="flex flex-col gap-4">
             <input
               type="text"
               placeholder="Username"
-              className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="p-2 border-2 text-black rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
               value={credentials.username}
               onChange={(e) =>
                 setCredentials({ ...credentials, username: e.target.value })
@@ -76,7 +78,7 @@ const BookingsPage = () => {
             <input
               type="password"
               placeholder="Password"
-              className="p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="p-2  rounded-md border-2 text-black focus:outline-none focus:ring-2 focus:ring-blue-500"
               value={credentials.password}
               onChange={(e) =>
                 setCredentials({ ...credentials, password: e.target.value })
@@ -84,7 +86,7 @@ const BookingsPage = () => {
             />
             <button
               type="submit"
-              className="bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600 transition"
+              className="bg-blue-500 border-2 border-black text-white p-2 rounded-md hover:bg-blue-600 transition"
             >
               Login
             </button>
