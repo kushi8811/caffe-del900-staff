@@ -95,7 +95,7 @@ const NewBooking = () => {
                   <p className="text-sm">
                     {b.date} at {b.time}
                   </p>
-                  <p className="text-xs">Guests: {b.guests}</p>
+                  <p className="text-xs">Guests: {b.guest}</p>
                   <p className="text-xs">Email: {b.email}</p>
                   <p className="text-xs">Phone: {b.phone}</p>
                   <p className="text-xs">
